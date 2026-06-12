@@ -1,0 +1,5 @@
+.env*
+.codex-run
+.next
+node_modules
+*.log
